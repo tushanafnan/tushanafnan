@@ -1,42 +1,22 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=190&text=TUSHAN%20AFNAN&fontSize=50&fontColor=FFFFFF&fontAlign=50&fontAlignY=40&desc=SOFTWARE%20ENGINEER%20%7C%20AI%20%2F%20ML%20%7C%20BLOCKCHAIN&descSize=17&descAlignY=67&color=0:0B1220,35:172B4D,70:3B2A73,100:13546D" width="100%" alt="Tushan Afnan — Software Engineer, AI / ML, Blockchain" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=2600&pause=800&color=67E8F9&center=true&vCenter=true&width=900&lines=Building+useful+software.;Engineering+full-stack+products.;Exploring+AI+and+intelligent+systems." alt="Building useful software · Engineering full-stack products · Exploring AI and intelligent systems" />
-</p>
-
-<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=190&text=TUSHAN%20AFNAN&fontSize=50&fontColor=FFFFFF&fontAlign=50&fontAlignY=40&desc=SOFTWARE%20ENGINEER%20%7C%20LLM%20RESEARCH%20%7C%20TRUSTWORTHY%20AI&descSize=17&descAlignY=67&color=0:0B1220,35:172B4D,70:3B2A73,100:13546D" width="100%" alt="Tushan Afnan — Software Engineer, LLM Research, Trustworthy AI" />
+</p><p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=2600&pause=800&color=67E8F9&center=true&vCenter=true&width=900&lines=Building+useful+software.;Engineering+full-stack+products.;Researching+reliable+LLM+interactions." alt="Building useful software · Engineering full-stack products · Researching reliable LLM interactions" />
+</p><p align="center">
   <a href="https://tushanafnan.com"><img src="https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=googlechrome&logoColor=67E8F9" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/tushanafnan"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://orcid.org/0009-0008-6311-0377"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
   <a href="https://www.hackerrank.com/profile/tush_pay"><img src="https://img.shields.io/badge/HACKERRANK-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
   <a href="mailto:tush.pay@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-<p align="center">
+</p><p align="center">
   <img src="https://img.shields.io/badge/BASED_IN-DALIAN%2C_CHINA-0E7490?style=flat-square&labelColor=111827" alt="Based in Dalian, China" />
-  <img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20%2B%20AI-7C3AED?style=flat-square&labelColor=111827" alt="Focus: Software and AI" />
+  <img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20%2B%20LLMs-7C3AED?style=flat-square&labelColor=111827" alt="Focus: Software and LLMs" />
   <img src="https://komarev.com/ghpvc/?username=tushanafnan&style=flat-square&color=0E7490&label=PROFILE+VIEWS" alt="Profile views" />
-</p>
-
-<p align="center">
+</p><p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:67E8F9,50:818CF8,100:F6C667" width="100%" alt="Cyan, violet, and gold gradient divider" />
-</p>
-
-<p align="center">
+</p><p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=62&text=ABOUT%20ME&fontSize=27&fontColor=FFFFFF&fontAlign=50&fontAlignY=55&color=0:0B1220,55:18445D,100:0E7490" width="100%" alt="About Me" />
-</p>
-
-<h2 align="center">I build software and enjoy figuring out how everything fits together.</h2>
-
-<h3 align="center">I'm Md. Sultanul Arefin Afnan (Tushan), a software engineer and scientific researcher pursuing an MSc in Software Engineering at Dalian University of Technology.</h3>
-
-<p align="center"><strong>I've worked on web applications, APIs, backend systems, and blockchain-based products. I prefer learning what a project needs rather than sticking to one tech stack.</strong></p>
-
-<h3 align="center">Lately, I've been exploring AI/ML and agentic AI, particularly how AI agents could help developers understand codebases, plan changes, and test software.</h3>
-
-<table>
+</p><h2 align="center">I build software and enjoy figuring out how everything fits together.</h2><h3 align="center">I'm Md. Sultanul Arefin Afnan (Tushan), a software engineer and researcher pursuing an MSc in Software Engineering at Dalian University of Technology under a Presidential Scholarship.</h3><p align="center"><strong>I've worked on full-stack applications, backend systems, business management platforms, and blockchain-based products. I enjoy taking a project from system design to production.</strong></p><h3 align="center">My current research focuses on how LLMs understand conversational context and provide more reliable responses, particularly in sensitive health-related interactions.</h3><table>
   <tr>
     <td width="33%" valign="top" align="center">
       <img src="https://img.shields.io/badge/BUILD-06B6D4?style=for-the-badge&labelColor=111827" alt="Build" />
@@ -53,17 +33,13 @@
     <td width="33%" valign="top" align="center">
       <img src="https://img.shields.io/badge/EXPLORE-F59E0B?style=for-the-badge&labelColor=111827" alt="Explore" />
       <h3>Applied AI</h3>
-      <p><strong>Machine Learning · Intelligent Systems</strong></p>
-      <p>Exploring how intelligent capabilities can become useful software features.</p>
+      <p><strong>Machine Learning · LLMs · NLP</strong></p>
+      <p>Exploring how language models can become more reliable and context-aware in real-world applications.</p>
     </td>
   </tr>
-</table>
-
-<p align="center">
+</table><p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=62&text=FEATURED%20BUILDS&fontSize=27&fontColor=FFFFFF&fontAlign=50&fontAlignY=55&color=0:0B1220,55:244B84,100:553493" width="100%" alt="Featured Builds" />
-</p>
-
-<table>
+</p><table>
   <tr>
     <td width="50%" valign="top">
       <p><img src="https://img.shields.io/badge/APPLIED_AI%20%2F%20ML-7C3AED?style=for-the-badge&logo=pytorch&logoColor=white" alt="Applied AI and machine learning" /></p>
@@ -96,21 +72,15 @@
       <p><code>React</code> <code>Material UI</code> <code>Firebase</code></p>
     </td>
   </tr>
-</table>
-
-<p align="center"><sub>Project descriptions reflect my résumé. Public source links are included where available.</sub></p>
-
-<p align="center">
+</table><p align="center"><sub>More projects and work samples are available on my <a href="https://tushanafnan.com/works">portfolio</a>.</sub></p><p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=62&text=EXPERIENCE&fontSize=27&fontColor=FFFFFF&fontAlign=50&fontAlignY=55&color=0:0B1220,55:145264,100:3058A0" width="100%" alt="Experience" />
-</p>
-
-<table>
+</p><table>
   <tr>
     <td width="25%" valign="top"><img src="https://img.shields.io/badge/MAY%202026%20%E2%80%94%20PRESENT-06B6D4?style=flat-square&labelColor=111827" alt="May 2026 to present" /></td>
     <td valign="top">
       <h3>Lead Software Engineer</h3>
-      <p><strong>Dalian Penghui Intr Trading Co., Ltd.</strong> · Dalian, China</p>
-      <h4>Lead a small development team, help define platform architecture and delivery workflows, translate business needs into implementation plans, and guide technical decisions.</h4>
+      <p><strong>Dalian Penghui International Trading Co., Ltd.</strong> · Dalian, China</p>
+      <h4>Lead the end-to-end development of <a href="https://chinawood.shop">Chinawood</a>, an international wood trading platform. Work across system architecture, frontend and backend development, ERP and administrative workflows, and production deployment.</h4>
     </td>
   </tr>
   <tr>
@@ -137,17 +107,11 @@
       <h4>Fixed bugs and maintained JavaScript/jQuery functionality, improved interface details, and supported the stability of web-based systems.</h4>
     </td>
   </tr>
-</table>
-
-<p align="center">
+</table><p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=62&text=TECH%20STACK&fontSize=27&fontColor=FFFFFF&fontAlign=50&fontAlignY=55&color=0:0B1220,55:3C2F75,100:923C79" width="100%" alt="Tech Stack" />
-</p>
-
-<p align="center">
+</p><p align="center">
   <img src="https://skillicons.dev/icons?i=c,java,js,python,react,nextjs,nodejs,express,fastapi,html,css,bootstrap,mongodb,firebase,tensorflow,pytorch,sklearn,git,github,docker,linux&perline=7" alt="C, Java, JavaScript, Python, React, Next.js, Node.js, Express, FastAPI, HTML, CSS, Bootstrap, MongoDB, Firebase, TensorFlow, PyTorch, scikit-learn, Git, GitHub, Docker and Linux" />
-</p>
-
-<table>
+</p><table>
   <tr>
     <td width="50%" valign="top">
       <h2>🌐 Application Engineering</h2>
@@ -171,43 +135,27 @@
     </td>
     <td valign="top">
       <h2>🔭 Technical Interests</h2>
-      <p><img src="https://img.shields.io/badge/Agentic_AI-7C3AED?style=flat-square" alt="Agentic AI" /> <img src="https://img.shields.io/badge/Intelligent_Systems-2563EB?style=flat-square" alt="Intelligent systems" /></p>
-      <p><img src="https://img.shields.io/badge/Machine_Learning-0891B2?style=flat-square" alt="Machine learning" /> <img src="https://img.shields.io/badge/Blockchain-0F766E?style=flat-square" alt="Blockchain" /> <img src="https://img.shields.io/badge/Cryptography-9333EA?style=flat-square" alt="Cryptography" /></p>
-      <h4>Autonomous systems · Scientific research · AI engineering</h4>
+      <p><img src="https://img.shields.io/badge/LLMs-7C3AED?style=flat-square" alt="Large language models" /> <img src="https://img.shields.io/badge/NLP-2563EB?style=flat-square" alt="Natural language processing" /></p>
+      <p><img src="https://img.shields.io/badge/Trustworthy_AI-0891B2?style=flat-square" alt="Trustworthy AI" /> <img src="https://img.shields.io/badge/LLM_Evaluation-0F766E?style=flat-square" alt="LLM evaluation" /> <img src="https://img.shields.io/badge/Human--AI_Interaction-9333EA?style=flat-square" alt="Human–AI interaction" /></p>
+      <h4>Conversational context · AI safety · Human-centered AI</h4>
     </td>
   </tr>
-</table>
-
-<p align="center">
+</table><p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=62&text=RESEARCH%20DIRECTION&fontSize=27&fontColor=FFFFFF&fontAlign=50&fontAlignY=55&color=0:0B1220,55:16556B,100:674091" width="100%" alt="Research Direction" />
-</p>
-
-<h3>My research has involved machine learning and blockchain, including co-authoring a paper presented at an IEEE conference. I also volunteer as a peer reviewer for Elsevier's <em>Blockchain: Research and Applications</em>.</h3>
-
-<h3>I'm now interested in autonomous software engineering: how AI agents can work with existing code, plan development tasks, write and test changes, and recognize when something goes wrong. It's an area I'd like to explore further through research.</h3>
-
-<p><strong>Research interests:</strong> AI/ML · Agentic AI · Software Engineering · Blockchain · Cryptography</p>
-
-<p align="center">
+</p><h3>My previous research focused on machine learning, blockchain, and distributed systems. My work includes a <a href="https://doi.org/10.3390/blockchains4040023">first-author review article</a> published in <em>Blockchains</em> and a co-authored IEEE conference paper. I also serve as a peer reviewer for Elsevier's <em>Blockchain: Research and Applications</em>.</h3><h3>My current master's thesis, <em>A Context-Adaptive Framework for Cyberchondria Risk Mitigation in LLM Interactions</em>, explores how conversational memory, context-aware risk assessment, and adaptive responses could reduce unnecessary anxiety in health-related LLM interactions. I'm interested in how we can evaluate these responses and make language models more reliable in sensitive situations.</h3><p><strong>Research interests:</strong> Large Language Models · Natural Language Processing · Trustworthy AI · LLM Evaluation · Human–AI Interaction</p><p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=62&text=EDUCATION&fontSize=27&fontColor=FFFFFF&fontAlign=50&fontAlignY=55&color=0:0B1220,55:214C84,100:147992" width="100%" alt="Education" />
-</p>
-
-<table>
+</p><table>
   <tr>
     <td width="22%" valign="top"><img src="https://img.shields.io/badge/2025%20%E2%80%94%20PRESENT-8B5CF6?style=for-the-badge&labelColor=111827" alt="2025 to present" /></td>
-    <td valign="top"><h3>MSc in Software Engineering</h3><h4>Dalian University of Technology · Dalian, China</h4></td>
+    <td valign="top"><h3>MSc in Software Engineering</h3><h4>Dalian University of Technology · Dalian, China</h4><p>Presidential Scholarship</p></td>
   </tr>
   <tr>
     <td valign="top"><img src="https://img.shields.io/badge/2021%20%E2%80%94%202025-0E7490?style=for-the-badge&labelColor=111827" alt="2021 to 2025" /></td>
     <td valign="top"><h3>B.Eng. in Computer Science and Technology</h3><h4>Dalian Polytechnic University · Dalian, China</h4></td>
   </tr>
-</table>
-
-<p align="center">
+</table><p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=62&text=GITHUB%20ACTIVITY&fontSize=27&fontColor=FFFFFF&fontAlign=50&fontAlignY=55&color=0:0B1220,55:44337D,100:9F3A7C" width="100%" alt="GitHub Activity" />
-</p>
-
-<p align="center">
+</p><p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/overview.dark.svg" />
     <img src="profile/overview.light.svg" width="49%" alt="GitHub account statistics" />
@@ -216,36 +164,22 @@
     <source media="(prefers-color-scheme: dark)" srcset="profile/languages.dark.svg" />
     <img src="profile/languages.light.svg" width="49%" alt="Most used GitHub languages" />
   </picture>
-</p>
-
-<p align="center">
+</p><p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/contributions.dark.svg" />
     <img src="profile/contributions.light.svg" width="78%" alt="GitHub contribution history and streaks" />
   </picture>
-</p>
-
-<p align="center">
+</p><p align="center">
   <a href="https://github.com/tushanafnan?tab=overview"><img src="https://img.shields.io/badge/VIEW_CONTRIBUTION_HISTORY-18181B?style=for-the-badge&logo=github&logoColor=67E8F9" alt="View contribution history on GitHub" /></a>
-</p>
-
-<p align="center"><sub>GitHub statistics are generated in this repository and refreshed automatically by GitHub Actions.</sub></p>
-
-<p align="center">
+</p><p align="center"><sub>GitHub statistics are generated in this repository and refreshed automatically by GitHub Actions.</sub></p><p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=62&text=LET%27S%20CONNECT&fontSize=27&fontColor=FFFFFF&fontAlign=50&fontAlignY=55&color=0:0B1220,55:155767,100:087D92" width="100%" alt="Let's Connect" />
-</p>
-
-<p align="center">
+</p><p align="center">
   <a href="https://tushanafnan.com"><img src="https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=googlechrome&logoColor=67E8F9" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/tushanafnan"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://orcid.org/0009-0008-6311-0377"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
   <a href="https://www.hackerrank.com/profile/tush_pay"><img src="https://img.shields.io/badge/HACKERRANK-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
   <a href="mailto:tush.pay@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-<p align="center">
+</p><p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:F6C667,50:818CF8,100:67E8F9" width="100%" alt="Gold, violet and cyan gradient divider" />
-</p>
-
-<h2 align="center">Build with intent. Engineer for the real world.</h2>
-<p align="center"><strong>Software Engineering · Product Delivery · Applied AI</strong></p>
+</p><h2 align="center">Build with intent. Engineer for the real world.</h2>
+<p align="center"><strong>Software Engineering · LLM Research · Trustworthy AI</strong></p>
